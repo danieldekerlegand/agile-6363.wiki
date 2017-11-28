@@ -18,3 +18,9 @@ _Static analysis with [JSHint](https://jshint.com/)_
 <br>
 _Acceptance testing with [ChimpJS](https://chimp.readme.io/)_
 <br>
+
+For the database, we used [SQLite](https://www.sqlite.org/), one of the most popular and lightweight engine available.
+
+For the user interface, we used [MaterializeCSS](http://materializecss.com/), which makes creating a simple, fluid design very easy.
+
+For the back-end, we used [AngularJS](https://angularjs.org/)
